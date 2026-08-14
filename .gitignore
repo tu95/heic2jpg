@@ -1,0 +1,8 @@
+# Build artifacts
+build/
+
+# Generated test images
+tests/out/
+
+# macOS
+.DS_Store
